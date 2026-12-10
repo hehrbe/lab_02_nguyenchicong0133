@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "May_tinh": {
+      "commandName": "Project",
+      "sqlDebugging": true
+    }
+  }
+}
